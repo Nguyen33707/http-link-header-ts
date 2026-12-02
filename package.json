@@ -1,0 +1,17 @@
+{
+  "name": "http-link-header-ts",
+  "version": "0.1.0",
+  "description": "Converts HTTP Link headers to and from arrays of relation targets with parameters.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
