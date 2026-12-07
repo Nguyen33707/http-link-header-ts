@@ -40,3 +40,10 @@ Parses a raw `Link` header value. Throws `SyntaxError` on malformed input and `T
 ### `serialize(links: Array<{ uri: string, rel?: string, params?: Record<string, string> }>): string`
 
 Serializes an array of link objects back into a `Link` header value. Throws `TypeError` if the input is not an array or if any link is missing a string `uri`, or if any parameter value is not a string.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
